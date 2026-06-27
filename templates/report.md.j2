@@ -1,0 +1,14 @@
+# URL & Domain Reputation Report
+
+## High-Risk URLs
+{% for r in results if r.risk_score >= 70 %}
+- URL: {{ r.url }}
+  Label: {{ r.label }}
+  Risk score: {{ r.risk_score }}
+  Key signals: {{ ", ".join(r.top_features) }}
+{% endfor %}
+
+## Recommended Actions
+- Block malicious and high-risk URLs at email and web gateways
+- Use reputation score as an enrichment signal, not sole decision
+- Educate users on lookalike domain techniques

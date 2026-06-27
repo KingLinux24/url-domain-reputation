@@ -1,0 +1,6 @@
+url,label
+https://accounts.google.com/login,benign
+http://secure-paypal-login-update.com,malicious
+https://login.microsoftonline.com,benign
+http://verify-account-now.ru/sso,malicious
+http://free-gift-cards.xyz,suspicious
